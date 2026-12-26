@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["APPLE_TEAM_ID.com.tenzy.toolkit"],
+        "components": [ { "/": "/tenzy/m.html", "comment": "Tenzy medicine list links (the list rides after #)" } ]
+      }
+    ]
+  }
+}
